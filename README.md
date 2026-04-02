@@ -1,2 +1,3 @@
-# windows-programming
-Programming for Windows in modern day
+# Windows Programming
+
+Kumpulan program-program untuk Windows mulai dari jaman dulu sampai sekarang.
